@@ -1,0 +1,79 @@
+/* Sidebar.css */
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #2d3436; /* Dark background for sidebar */
+  color: #dfe6e9; /* Light text color */
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.avatar {
+  background-color: #ffffff; /* White background for avatar */
+  border: 2px solid #b2bec3; /* Light border for avatar */
+}
+
+.profile-info {
+  margin-left: 15px;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: #b2bec3;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  color: #dfe6e9;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.nav-item:hover {
+  background-color: #636e72; /* Hover effect */
+}
+
+.nav-icon {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.nav-text {
+  font-size: 16px;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  color: #dfe6e9;
+  background-color: #ff7675; /* Highlight color for logout */
+  border: none;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #e74c3c; /* Darker shade on hover */
+}
